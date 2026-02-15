@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EZ MART | Premium Shopping</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Header & Navigation -->
+    <header class="header">
+        <div class="container header-container">
+            <a href="#" class="logo">EZ MART</a>
+
+            <div class="header-actions">
+                <button class="cart-btn" id="cartToggle">
+                    Cart (<span id="cartCount">0</span>)
+                </button>
+                <button class="hamburger" aria-label="Toggle navigation">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+            </div>
+
+            <nav class="nav">
+                <ul class="nav-list">
+                    <li><a href="#home" class="nav-link">Home</a></li>
+                    <li><a href="#products" class="nav-link">Products</a></li>
+                    <li><a href="#about" class="nav-link">About</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Shopping Cart Overlay -->
+    <div class="cart-overlay" id="cartOverlay">
+        <div class="cart-sidebar">
+            <div class="cart-header">
+                <h2>Your Cart</h2>
+                <button class="close-cart" id="closeCart">&times;</button>
+            </div>
+            <div class="cart-items" id="cartItems">
+                <!-- Cart items will be injected here -->
+                <p class="empty-msg">Your cart is empty.</p>
+            </div>
+            <div class="cart-footer">
+                <div class="promo-code-section">
+                    <input type="text" id="promoInput" placeholder="Promo Code">
+                    <button id="applyPromoBtn" class="btn btn-secondary">Apply</button>
+                </div>
+                <p id="promoMessage"></p>
+                <div class="cart-total">
+                    <span>Total:</span>
+                    <span id="cartTotal">₹0.00</span>
+                </div>
+                <button class="btn btn-primary btn-block">Checkout</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="container hero-content">
+            <h1>BLACK FRIDAY EXCLUSIVE</h1>
+            <p>FLAT 20% OFF* With Code: <strong>VD20</strong></p>
+            <a href="#products" class="btn btn-primary">Shop The Collection</a>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section id="products" class="products-section">
+        <div class="container">
+            <h2 class="section-title">Trending Now</h2>
+            <div class="product-grid">
+                <!-- Product 1 -->
+                <article class="product-card">
+                    <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?q=80&w=1780&auto=format&fit=crop"
+                        alt="Classic Tee" class="product-image">
+                    <div class="product-info">
+                        <h3>Classic Tee</h3>
+                        <p class="price">₹999</p>
+                        <button class="btn btn-secondary add-to-cart" data-id="1" data-name="Classic Tee"
+                            data-price="999">Add to Cart</button>
+                    </div>
+                </article>
+                <!-- Product 2 -->
+                <article class="product-card">
+                    <img src="https://images.unsplash.com/photo-1605908502724-9093a79a1b39?q=80&w=1964&auto=format&fit=crop"
+                        alt="Denim Jacket" class="product-image">
+                    <div class="product-info">
+                        <h3>Denim Jacket</h3>
+                        <p class="price">₹3,499</p>
+                        <button class="btn btn-secondary add-to-cart" data-id="2" data-name="Denim Jacket"
+                            data-price="3499">Add to Cart</button>
+                    </div>
+                </article>
+                <!-- Product 3 -->
+                <article class="product-card">
+                    <img src="https://images.unsplash.com/photo-1556821840-3a63f95609a7?q=80&w=1887&auto=format&fit=crop"
+                        alt="Urban Hoodie" class="product-image">
+                    <div class="product-info">
+                        <h3>Urban Hoodie</h3>
+                        <p class="price">₹2,499</p>
+                        <button class="btn btn-secondary add-to-cart" data-id="3" data-name="Urban Hoodie"
+                            data-price="2499">Add to Cart</button>
+                    </div>
+                </article>
+                <!-- Product 4 -->
+                <article class="product-card">
+                    <img src="https://images.unsplash.com/photo-1624378439575-d8705ad7ae80?q=80&w=1897&auto=format&fit=crop"
+                        alt="Chino Pants" class="product-image">
+                    <div class="product-info">
+                        <h3>Chino Pants</h3>
+                        <p class="price">₹1,999</p>
+                        <button class="btn btn-secondary add-to-cart" data-id="4" data-name="Chino Pants"
+                            data-price="1999">Add to Cart</button>
+                    </div>
+                </article>
+                <!-- Product 5 -->
+                <article class="product-card">
+                    <img src="https://images.unsplash.com/photo-1549298916-b41d501d3772?q=80&w=2012&auto=format&fit=crop"
+                        alt="White Sneakers" class="product-image">
+                    <div class="product-info">
+                        <h3>White Sneakers</h3>
+                        <p class="price">₹2,999</p>
+                        <button class="btn btn-secondary add-to-cart" data-id="5" data-name="White Sneakers"
+                            data-price="2999">Add to Cart</button>
+                    </div>
+                </article>
+                <!-- Product 6 -->
+                <article class="product-card">
+                    <img src="https://images.unsplash.com/photo-1553062407-98eeb64c6a62?q=80&w=1887&auto=format&fit=crop"
+                        alt="Leather Backpack" class="product-image">
+                    <div class="product-info">
+                        <h3>Leather Backpack</h3>
+                        <p class="price">₹4,999</p>
+                        <button class="btn btn-secondary add-to-cart" data-id="6" data-name="Leather Backpack"
+                            data-price="4999">Add to Cart</button>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <h2 class="section-title">Contact Us</h2>
+            <form class="contact-form">
+                <div class="form-group">
+                    <label for="name">Name</label>
+                    <input type="text" id="name" name="name" required placeholder="Name">
+                </div>
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" required placeholder="Email">
+                </div>
+                <div class="form-group">
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" rows="5" required placeholder="Message"></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary">Send</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 EZ MART. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
